@@ -339,6 +339,18 @@ export let contactsData = [
             "content": faWeibo
         }
     },
+    {
+        "id": "yo",
+        "name": "Yo",
+        "alias": ["요","justyoco"],
+        "contact": "eojin",
+        "url": "https://justyo.co/eojin",
+        "attributes": ["socialnetwork"],
+        "icon": {
+            "type": "text",
+            "content": null
+        }
+    },
     // {
     //     "id": "ello",
     //     "name": "Ello",
