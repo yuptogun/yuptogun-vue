@@ -16,7 +16,7 @@
     "@fortawesome/vue-fontawesome": "^3.0.3",
     "@vueuse/core": "^14.4.0",
     "vue": "^3.3.4",
-    "vue-i18n": "^11.4.2"
+    "vue-i18n": "^11.4.22"
   },
   "devDependencies": {
     "@tailwindcss/forms": "^0.5.6",
